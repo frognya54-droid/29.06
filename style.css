@@ -7,13 +7,13 @@
 }
 
 :root {
-  --bg: #0f172a;
+  --bg: #0c2253;
   --surface: #1e293b;
-  --accent: #38bdf8;
-  --accent-hover: #0ea5e9;
+  --accent: #0481e0;
+  --accent-hover: #46acff;
   --text: #f1f5f9;
   --muted: #94a3b8;
-  --border: #334155;
+  --border: #314158;
 }
 
 body {
